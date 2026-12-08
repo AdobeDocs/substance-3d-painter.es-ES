@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-painter/release-notes/know-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-painter/release-notes/know-issues.html"
 breadcrumb-title: ""
 description: Revise los problemas conocidos de Substance 3D Painter para estar informado de las limitaciones actuales y las soluciones alternativas en la última versión.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Problemas conocidos
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 08fc43babcb6f7a9be61508748c4068b6bd0c8b6
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -24,19 +24,27 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * `[Baking]` La interpretación del sufijo de coincidencia por nombre es incorrecta
 * `[Baking]` Las costuras Uv no aparecen después de la reimportación de mes
 * `[Baking]` artefactos similares a una cuadrícula con algunos valores
+* `[Baking]` Agujeros de geometría de jaula al pintar en una Isla de UV
+* `[Baking]` La jaula desaparece al cambiar del modo de jaula de Pintura al modo automático
+
+* `[Engine]` Error al usar Materiales inteligentes si el conjunto de texturas no tiene el icono 1001
+* `[Engine]` Pintar con la herramienta Clonar en colores de cambio de canal normales incorrectamente
+* La máscara de geometría `[Engine]` muestra artefactos en los bordes UV con capas con instancias
+* Se perdió el dispositivo GPU `[Engine]` al volver a calcular pilas de capas específicas
+* `[Engine]` Problemas de color con los canales de usuario utilizados en filtros personalizados que utilizan puntos de anclaje
 
 * `[Substance]` Varios errores ortográficos en los recursos
 * `[Substance]` El espacio en blanco rompe la condición de visibilidad
 * `[Substance]` Los ajustes preestablecidos de algunos materiales tardan demasiado en cargarse
 * `[Substance]` No se puede importar el recurso con usos mixtos
 
-* `[Engine]` Error al usar Materiales inteligentes si el conjunto de texturas no tiene el icono 1001
-* `[Engine]` Pintar con la herramienta Clonar en colores de cambio de canal normales incorrectamente
-* La máscara de geometría `[Engine]` muestra artefactos en los bordes UV con capas con instancias
-
 * `[Color Management]` Enlaces incompatibles con generador no utilizados en máscara
 * `[Color Management]` Los resultados del filtro no se tienen en cuenta correctamente
 * `[Color Management]` HDR. las conversiones de espacio de color con ACE en Linux producen colores con sujeción
+
+* `[Mac]` `[OpenPBR]` artefactos de Textura en la ventanilla con valores de escala de radio subsuperficial específicos
+* `[Mac]` `[Baking]` Problema de rendimiento en la ventana gráfica del modo de hace un bake con la pintura en jaula
+* El sesgo de Mipmap `[Mac]` del filtrado de Texturas en Configuración de pantalla no tiene efecto
 
 * Los recursos de `[Shelf]` obtienen un uso incorrecto si se colocan en una carpeta con un nombre específico
 * `[Shelf]` `[Substance]` Datos de usuario no tomados en cuenta para la generación de miniaturas de estantería
@@ -47,6 +55,9 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * Error de `[Scripting]` `[Javascript]` &quot;Deshabilitado&quot; al especificar el parámetro de tramado en las funciones de exportación
 * `[Scripting]` `[Python]` Varios errores tipográficos en el módulo substance_painter.project
 
+* `[Export]` GLTF se exporta con un tamaño incorrecto
+* `[Export]` Sbsar exportó desde un proyecto utilizando el final de OpenPBR con usos de ASM
+
 * El Height `[Path]` que mezcla muchas rutas puede causar artefactos
 * Problema de visibilidad de la selección de cuadrado azul de `[Path]`
 
@@ -56,8 +67,8 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * `[Viewport]` Desfase del cursor en la parte inferior de la ventana gráfica del modo de hacer un bake
 * `[Viewport]` Arrastrar la selección de relleno de polígono de una ventana a otra puede causar retrasos en la ventana gráfica
 
-* `[Cage Painting]` Agujeros de geometría de jaula al pintar en una Isla de UV
-* Problema de rendimiento de `[Cage Painting]` en la ventana gráfica del modo de hacer un bake en Mac
+* `[Python]` Algunas funciones obsoletas generan una advertencia, pero no dicen quiénes son
+* `[Python]` `[Documentation]` Nombres de canales incorrectos en la clase OpenPBR11
 
 * `[gltf]` No se pueden abrir archivos exportados a través del Exportador de Babylon
 * Error de `[Displacement]` al pintar
@@ -79,7 +90,6 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * Los mapas de posición de `[UV Tile sequence]` no se importan correctamente
 * La máscara de combinación de Heightes `[UVTiles]` no se actualiza con la máscara de Mosaico de UV
 * `[Import]` No se puede importar el archivo obj con valores &quot;nan&quot;
-* `[Export]` GLTF se exporta con un tamaño incorrecto
 * El nombre de `[Texture Set]` puede estar vacío
 * `[Layer stack]` Copiar en máscara cambia al modo de material
 * Error de `[UI]` en la configuración del fabricante de pinceles
@@ -101,11 +111,10 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * Problemas de escala de `[FBX]`
 * Se pueden seleccionar `[Texture set list]` Mosaicos de UV al mismo tiempo que un conjunto de texturas
 * `[Paint Properties]` Al hacer clic con el botón derecho en la ventana de propiedades de pintura no se abre el menú emergente de ajustes preestablecidos
-* `[MACOS]` `[Subsurface Scattering]` Ruido de memoria con algunos valores de escala de radio SS
-* El sesgo de Mipmap `[Mac]` del filtrado de Texturas en Configuración de pantalla no tiene efecto
 * La ventana emergente Guardar de `[Project]` aparece al cerrarse aunque el proyecto no se haya modificado
 * `[Library]` Painter puede quedarse bloqueado generando miniaturas de mapas de entorno
 * `[Windows]` `[Nvidia]` La generación de vistas previas de pinceles y materiales puede dar lugar a un TDR.
+* `[Mesh import]` No se identifican los bitangents incorrectos
 * Los recursos no cuadrados se estiran cuando se utilizan en las ranuras del canal del pincel
 * Error al descodificar la sustancia
 * Los UV no perfectamente superpuestos pueden crear artefactos
@@ -124,7 +133,7 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * Los parámetros del pincel que se modifican desde la barra de herramientas contextual no aparecen en el historial
 * No se puede cambiar el nombre de los ajustes preestablecidos de exportación ni eliminarlos si ya los ha eliminado y creado de nuevo en esta sesión
 * La asignación de canales no funciona en la previsualización de la herramienta de proyección en algunos casos
-* El error de coincidencia de malla no ignora otras políticas altas cuando el conjunto de coincidencia por nombre y textura seleccionada solo está activado
+* La ampliación de la resolución del conjunto de texturas de 2k a 4k en proyectos pesados provoca la pérdida de información del canal
 
 ## Estabilidad
 
@@ -135,4 +144,5 @@ En esta página se enumeran todos los problemas conocidos activos presentes en l
 * `[Crash]` Crear textos muy largos en la cinta de opciones puede bloqueo
 * `[Crash]` Volver al modo de pintura después de que el dispositivo se haga un bake
 * `[Crash]` Salir de Painter después de cancelar la exportación de mapas
-* `[Crash]` Exportando malla con algunos símbolos especiales en el nombre de la cámara
+* `[Crash]` Exportar malla con algunos símbolos especiales en el nombre de la cámara puede provocar un bloqueo
+* `[Crash]` Volver a importar malla después de copiar contenido
