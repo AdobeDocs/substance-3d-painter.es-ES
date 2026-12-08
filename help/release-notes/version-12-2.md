@@ -2,9 +2,9 @@
 title: Versión 12.2
 description: Notas de la versión 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -231,6 +231,35 @@ Se han añadido funciones y mejoras adicionales en esta versión:
   Para obtener más información sobre estas texturas del motor, consulte la [página de documentación dedicada](https://experienceleague.adobe.com/es/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Notas de la versión
+
+### 12.2.1
+
+Fecha de publicación: **2026/12/08**
+
+Resumen: **Versión secundaria**
+
+**Agregado:**
+
+* &lbrack;Haciendo un bake&rbrack; La visualización de errores de coincidencia alta utiliza Coincidencia por nombre
+
+**Corregido:**
+
+* &lbrack;Bloqueo&rbrack; La exportación de mallas con algunos símbolos especiales en el nombre de la cámara puede provocar un bloqueo
+* &lbrack;Bloqueo&rbrack;&lbrack;Búsqueda guardada&rbrack; Expandir la lista de bibliotecas mientras está seleccionada una consulta guardada
+* &lbrack;Bloqueo&rbrack; Eliminación de capas con algunas pilas de capas específicas
+* &lbrack;Haciendo un bake&rbrack; Agujeros de geometría de jaula al pintar en una Isla de UV
+* &lbrack;Haciendo un bake&rbrack; La jaula desaparece al cambiar del modo de jaula de Pintura al modo automático
+* &lbrack;Mac&rbrack;&lbrack;Haciendo un bake&rbrack; Problema de rendimiento en la ventanilla del modo de hace un bake con la pintura en jaula
+* &lbrack;Proyecto&rbrack; La ventana emergente Guardar aparece al cerrarse aunque el proyecto no se haya modificado
+* &lbrack;Viewport&rbrack; Retardo del cursor en la parte inferior de la ventana gráfica del modo de hacer un bake
+* &lbrack;Motor&rbrack; Dispositivo GPU perdido al volver a calcular pilas de capas específicas
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; Artefactos de textura en la ventana gráfica con valores de escala de radio subsuperficial específicos
+* &lbrack;Biblioteca&rbrack; Painter puede quedarse bloqueado generando miniaturas de mapas de entorno
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; La generación de vistas previas de pinceles y materiales puede dar lugar a un TDR.
+* &lbrack;Exportar&rbrack; &lbrack;USD&rbrack; El ajuste Pared fina siempre se desactiva al exportar proyectos/ajustes de OpenPBR
+* &lbrack;Exportar&rbrack; Subsar exportado desde un proyecto utilizando el final de OpenPBR con usos de ASM
+* &lbrack;Python&rbrack; Problemas en la lista iterativa de canales tras cambios de OpenPBR
+* &lbrack;Python&rbrack; Algunas funciones obsoletas generan una advertencia, pero no dicen quiénes son
 
 ### 12.2.0
 
