@@ -2,9 +2,9 @@
 title: Versión 12.2
 description: Notas de la versión 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ El nuevo **modo de pintura de jaula** es un desplazamiento de jaula por píxel q
 
   Un parámetro **Strength** en la barra de herramientas superior establece el valor de desplazamiento aplicado por el trazo. También están disponibles los controles habituales **Size**, **Flow**, **Stroke opacity** y **Spacing**, así como el botón **Invert value**. También se admite la simetría.
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **Usar Relleno poligonal para seleccionar y rellenar partes enteras de la malla**
 
@@ -241,6 +239,7 @@ Resumen: **Versión secundaria**
 **Agregado:**
 
 * &lbrack;Haciendo un bake&rbrack; La visualización de errores de coincidencia alta utiliza Coincidencia por nombre
+* &lbrack;Rendimiento&rbrack; Desfragmentar la memoria de la GPU cuando Painter está inactivo o desenfocado
 
 **Corregido:**
 
